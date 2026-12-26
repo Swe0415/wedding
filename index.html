@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#dff3ff"><title>Our Wedding Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div><div class="sparkle-field"></div>
+<main class="deck" id="deck">
+  <header class="topbar"><div class="monogram">A <i>&</i> B</div><div class="top-label">A CELEBRATION OF LOVE</div><button class="sound" id="musicToggle">♫ <span>Music off</span></button></header>
+
+  <section class="slide active" data-title="Invitation">
+    <div class="frame"></div><div class="flower">✿</div>
+    <p class="eyebrow">TOGETHER WITH THEIR FAMILIES</p>
+    <h1>Our Wedding</h1><div class="ornament">— ❦ —</div>
+    <p class="intro">Two hearts, one beautiful journey.<br>We would love for you to be part of our special day.</p>
+    <div class="couple"><span>Alexandra</span><i>&</i><span>Benjamin</span></div>
+    <div class="date-line"><b></b>SATURDAY · 20 JUNE 2027<b></b></div>
+    <p class="venue">THE BLUE GARDEN · YANGON, MYANMAR</p>
+    <div class="hint">LET THE CELEBRATION BEGIN <span>✧</span></div>
+  </section>
+
+  <section class="slide" data-title="Our story">
+    <p class="eyebrow">A PROMISE OF FOREVER</p><h2>Two souls, one story</h2>
+    <p class="sub">A new chapter begins, and your presence would make it even more meaningful.</p>
+    <div class="rings"><div class="ring"></div><div class="ring r2"></div><span>♡</span><b>✦</b></div>
+    <div class="script-note">The beginning of always</div>
+  </section>
+
+  <section class="slide memory-slide" data-title="Our memories">
+    <p class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</p><h2>Our Memories</h2>
+    <p class="sub">Every beautiful chapter is made of little moments.</p>
+    <div class="memory-layout">
+      <button class="photo-arrow prev-photo" id="prevPhoto" aria-label="Previous photo">‹</button>
+      <figure class="memory-photo"><img id="memoryImage" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85" alt="Wedding memory"><figcaption><span id="memoryCaption">A moment to remember</span><small id="photoCount">01 / 03</small></figcaption></figure>
+      <button class="photo-arrow next-photo" id="nextPhoto" aria-label="Next photo">›</button>
+    </div>
+    <div class="memory-dots" id="memoryDots"><button class="selected" aria-label="Photo 1"></button><button aria-label="Photo 2"></button><button aria-label="Photo 3"></button></div>
+    <p class="memory-tip">Replace the sample photos with your own memories.</p>
+  </section>
+
+  <section class="slide" data-title="Save the date">
+    <p class="eyebrow">THE CELEBRATION</p><h2>Save the date</h2><p class="sub">Please join us as we begin our forever.</p>
+    <div class="date-card"><span>JUNE</span><strong>20</strong><span>2027 · SATURDAY</span></div>
+    <div class="event-row"><article><span>♡</span><h3>The Ceremony</h3><b>10:00 AM</b><small>The Blue Garden</small></article><article><span>✧</span><h3>The Reception</h3><b>12:00 PM</b><small>The Blue Garden Hall</small></article></div>
+  </section>
+
+  <section class="slide" data-title="Location">
+    <p class="eyebrow">FIND YOUR WAY</p><h2>Meet us there</h2><p class="sub">We look forward to welcoming you.</p>
+    <div class="map-card"><div class="map-art"><div class="river"></div><div class="road ra"></div><div class="road rb"></div><div class="road rc"></div><div class="pin">♥</div><label>OUR SPECIAL PLACE</label></div>
+      <div class="place"><span>⌖</span><div><b>The Blue Garden</b><small>Yangon, Myanmar · Replace with exact venue address</small></div></div>
+      <a id="mapLink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The%20Blue%20Garden%2C%20Yangon%2C%20Myanmar">Open in Google Maps ↗</a>
+    </div>
+  </section>
+
+  <section class="slide final-slide" data-title="With love">
+    <div class="flower">✿</div><p class="eyebrow">WITH LOVE AND GRATITUDE</p>
+    <div class="final-quote">“The best thing to hold onto in life is each other.”</div>
+    <p class="sub">We can't wait to celebrate with you.</p><div class="final-names">Alexandra <i>&</i> Benjamin</div>
+    <div class="end-heart">♡</div>
+  </section>
+
+  <nav class="controls">
+    <button id="prevSlide" class="nav-arrow" aria-label="Previous slide">←</button>
+    <div class="slide-status"><span id="slideNumber">01</span><div class="progress"><i id="progressBar"></i></div><span>06</span></div>
+    <div class="dots" id="slideDots"></div>
+    <button id="nextSlide" class="nav-arrow" aria-label="Next slide">→</button>
+  </nav>
+  <div class="side-caption" id="sideCaption">INVITATION</div>
+</main>
+<audio id="bgMusic" loop><source src="music.mp3" type="audio/mpeg"></audio>
+<script src="script.js"></script>
+</body></html>
